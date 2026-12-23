@@ -5,11 +5,10 @@ Use a self-hosted HTTP(S) update feed with NativePHP Desktop. This package regis
 ## Install
 
 Requires PHP 8.3+ and `nativephp/desktop` 2.6 or later in the 2.x series.
-Install from GitHub by adding this VCS repository in your NativePHP app:
+Run this in your NativePHP app to install from Packagist:
 
 ```sh
-composer config repositories.nativephp-http-updater-driver vcs https://github.com/develate/nativephp-http-updater-driver.git
-composer require develate/nativephp-http-updater-driver:dev-main
+composer require develate/nativephp-http-updater-driver
 ```
 
 Laravel discovers the service provider automatically. If you've disabled package discovery, register `Develate\NativePhpHttpUpdaterDriver\HttpUpdaterServiceProvider` in `bootstrap/providers.php`.
