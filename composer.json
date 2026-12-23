@@ -1,0 +1,28 @@
+{
+    "name": "develate/nativephp-http-updater-driver",
+    "description": "Use a self-hosted HTTP(S) update feed with NativePHP Desktop.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "nativephp/desktop": "^2.6"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^10.0 || ^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Develate\\NativePhpHttpUpdaterDriver\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Develate\\NativePhpHttpUpdaterDriver\\HttpUpdaterServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "test": "phpunit --bootstrap vendor/autoload.php tests"
+    }
+}
